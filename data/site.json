@@ -1,0 +1,72 @@
+{
+  "mark": "调",
+  "kicker": "作战手册 · 毛选方法线 01",
+  "title": "毛泽东选集(1-4卷) · 作战手册",
+  "subtitle": "毛泽东 · 调查研究 / 抓主要矛盾 / 一般个别结合",
+  "description": "《毛泽东选集（1-4卷）》实战拆书：给一人多岗英语老师与二娃妈妈的调查-抓手方法册。先调查事实、再抓主要矛盾、再做小动作复盘。",
+  "color": "#8b4a3b",
+  "stats": [
+    "5 张作战页",
+    "调查 / 主矛盾 / 弹钢琴",
+    "Markdown + HTML + Mermaid",
+    "原句与改写分开标"
+  ],
+  "hero": {
+    "eyebrow": "调查研究 · 先看事实，再动手",
+    "title": "没有调查先别下结论，一次只抓一个主矛盾",
+    "lead": "《毛泽东选集（1-4卷）》实战拆书——给一人多岗英语老师与二娃妈妈的方法手册。只取调查、抓重点、试点复盘，不拿原句压人。",
+    "primary": {
+      "label": "先看一页作战手册",
+      "href": "#/page/content/00-manual.md"
+    },
+    "secondary": {
+      "label": "复制调查—抓手卡",
+      "href": "#/page/content/02-action-cards.md"
+    },
+    "cardTag": "调查抓手",
+    "cardTitle": "事实 → 主矛盾 → 小动作",
+    "cardDesc": "先问发生了什么，再抓这一周最关键的一件，做完看证据，不凭情绪大改。",
+    "points": [
+      "事实3问",
+      "一课一抓手",
+      "弹钢琴排期"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "先读这张 · 800–1200 字",
+      "title": "一页作战手册（1–7 全）",
+      "desc": "定位、调查/主矛盾/群众路线、4 条招式与避坑。",
+      "href": "content/00-manual.md"
+    },
+    {
+      "kicker": "看图速记 · 4 张图",
+      "title": "调查抓手四步",
+      "desc": "先调查再发言、一课一抓手、一般个别结合、弹钢琴。",
+      "href": "content/01-diagrams.md"
+    },
+    {
+      "kicker": "直接抄 · 复制即用",
+      "title": "调查—抓手卡",
+      "desc": "事实3问、主矛盾、规则+个别、1主2小2延后。",
+      "href": "content/02-action-cards.md"
+    },
+    {
+      "kicker": "三条战线 · 实战剧本",
+      "title": "内线/课堂/经营剧本",
+      "desc": "先事实、再抓手、再复盘，接沟通与电量。",
+      "href": "content/03-combo.md"
+    },
+    {
+      "kicker": "安心核对 · 不虚构",
+      "title": "来源与原文核对",
+      "desc": "本地EPUB版本说明、关键原句与改写边界。",
+      "href": "content/04-source.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[\"调查事实\"] --> B[\"抓主要矛盾\"]\n  B --> C[\"做一个小动作\"]\n  C --> D[\"看证据复盘\"]\n  D --> A",
+  "homeNote": "<strong>使用顺序：</strong>先抄 <a href=\"#/page/content/02-action-cards.md\">调查—抓手卡</a>，下次冲突前先写 3 条事实；课堂与经营线一次只抓一个主矛盾，电量仍按 <a href=\"https://jun864-runner.github.io/energy-management/\">第 4 本</a>守住。",
+  "sidebarFoot": "调查抓手方法 · 毛选01<br>原书仅本地保留，不入库",
+  "footer": "拆书作战手册 · 《毛泽东选集(1-4卷)》 · 仅供个人实战参考 · <a href=\"#/all\">全部页面</a>",
+  "defaultPage": ""
+}
